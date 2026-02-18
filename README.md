@@ -26,7 +26,6 @@ A sleek and responsive personal portfolio website built using **HTML and CSS**. 
 ---
 
 ## 📂 Folder Structure
-
 project-folder/
 │
 ├── assets/
