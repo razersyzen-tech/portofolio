@@ -1,9 +1,31 @@
-Fonts
+# Personal Portfolio Website
+
+A sleek and responsive personal portfolio website built using **HTML and CSS**. Designed with a modern dark theme, smooth animations, and a clean layout, this project is ideal for showcasing profile information, skills, and social links professionally.
 
 ---
 
-##  ~B Folder Structure
+## 📌 Features
 
+* Modern minimalist interface
+* Fully responsive layout
+* Animated typing text effect (CSS only)
+* Interactive social media icons
+* Smooth hover animations
+* Profile image highlight effect
+* Clean typography and spacing
+
+---
+
+## 🛠️ Built With
+
+* HTML5
+* CSS3 (Flexbox + Media Queries + Animations)
+* Font Awesome Icons
+* Google Fonts
+
+---
+
+## 📂 Folder Structure
 
 project-folder/
 │
